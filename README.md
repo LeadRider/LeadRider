@@ -20,5 +20,4 @@ I use modern asynchronous and synchronous frameworks to create effective Telegra
 **My bot development stack:**
 
 [![Aiogram](https://img.shields.io/badge/-Aiogram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://docs.aiogram.dev/)
-[![pyTelegramBotAPI](https://img.shields.io/badge/-pyTelegramBotAPI-259cd8?style=for-the-badge&logo=telegram&logoColor=white)](https://github.com/eternnoir/pyTelegramBotAPI)
 [![python-telegram-bot](https://img.shields.io/badge/python--telegram--bot-37aee2?style=for-the-badge&logo=telegram&logoColor=white)](https://github.com/python-telegram-bot/python-telegram-bot)
