@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="banner.png" alt="LeadRider banner" width="100%">
@@ -44,33 +45,63 @@ I enjoy exploring technologies, solving practical problems and turning ideas int
   <img src="https://img.shields.io/badge/React-181818?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
 </p>
 
+---
+
 ## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/LeadRider/gdebenz-client-api-docs">ГдеБЕНЗ API</a></h3>
-      <p>Client API documentation and integration resources.</p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/LeadRider/GeoSnap">GeoSnap</a></h3>
-      <p>A geolocation-focused project.</p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <h3><a href="https://github.com/LeadRider/vk-turn-proxy">VK Turn Proxy</a></h3>
-      <p>Proxy project focused on VK TURN connectivity and protocol support.</p>
-    </td>
-  </tr>
-</table>
-
-## GitHub
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=LeadRider&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff4040&icon_color=ff4040&text_color=c9d1d9" alt="LeadRider GitHub statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeadRider&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff4040&text_color=c9d1d9" alt="Most used languages">
+<a href="https://github.com/LeadRider/gdebenz-client-api-docs">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LeadRider&repo=gdebenz-client-api-docs&hide_border=true&bg_color=0d1117&title_color=ff4040&icon_color=ff4040&text_color=c9d1d9" alt="ГдеБЕНЗ API">
+</a>
+<a href="https://github.com/LeadRider/GeoSnap">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LeadRider&repo=GeoSnap&hide_border=true&bg_color=0d1117&title_color=ff4040&icon_color=ff4040&text_color=c9d1d9" alt="GeoSnap">
+</a>
+<a href="https://github.com/LeadRider/vk-turn-proxy">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LeadRider&repo=vk-turn-proxy&hide_border=true&bg_color=0d1117&title_color=ff4040&icon_color=ff4040&text_color=c9d1d9" alt="VK Turn Proxy">
+</a>
+
+</div>
+
+---
+
+## GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=LeadRider&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=ff4040&icon_color=ff4040&text_color=c9d1d9&rank_icon=github" alt="GitHub Statistics">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeadRider&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=ff4040&text_color=c9d1d9" alt="Most Used Languages">
+
+</div>
+
+---
+
+## GitHub Streak
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=LeadRider&theme=dark&hide_border=true&background=0D1117&stroke=FF4040&ring=FF4040&fire=FF4040&currStreakLabel=FF4040" alt="GitHub Streak">
+
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LeadRider&bg_color=0d1117&color=ff4040&line=ff4040&point=ffffff&area=true&hide_border=true" alt="Contribution Activity">
+
+</div>
+
+---
+
+## GitHub Trophies
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=LeadRider&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies">
 
 </div>
 
@@ -78,10 +109,24 @@ I enjoy exploring technologies, solving practical problems and turning ideas int
 
 <div align="center">
 
-### Get in touch
+<img src="https://komarev.com/ghpvc/?username=LeadRider&label=PROFILE+VIEWS&color=ff4040&style=flat-square" alt="Profile Views">
 
-[![Telegram](https://img.shields.io/badge/Telegram-@http2__js-181818?style=for-the-badge&logo=telegram&logoColor=26A5E4)](https://t.me/http2_js)
-[![Website](https://img.shields.io/badge/Website-leadrider.github.io-181818?style=for-the-badge&logo=googlechrome&logoColor=white)](https://leadrider.github.io)
+</div>
+
+---
+
+## Get in Touch
+
+<div align="center">
+
+<a href="https://t.me/http2_js">
+  <img src="https://img.shields.io/badge/Telegram-@http2__js-181818?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram">
+</a>
+<a href="https://leadrider.github.io">
+  <img src="https://img.shields.io/badge/Website-leadrider.github.io-181818?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website">
+</a>
+
+<br><br>
 
 <sub>Made by LeadRider</sub>
 
