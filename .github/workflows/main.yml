@@ -1,0 +1,60 @@
+
+name: Update Profile Statistics
+
+on:
+  schedule:
+    - cron: "20 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate statistics
+        uses: cicirello/user-statistician@v1
+        with:
+          image-file: images/overview.svg
+          custom-title: LeadRider - GitHub Overview
+          colors: "#0d1117 #30363d #ff4040 #ff4040 #c9d1d9"
+          category-order: general, repositories
+          locale: en
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate languages
+        uses: cicirello/user-statistician@v1
+        with:
+          image-file: images/languages.svg
+          custom-title: Most Used Languages
+          colors: "#0d1117 #30363d #ff4040 #ff4040 #c9d1d9"
+          category-order: languages
+          max-languages: 8
+          locale: en
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate contributions
+        uses: cicirello/user-statistician@v1
+        with:
+          image-file: images/contributions.svg
+          custom-title: Contribution Statistics
+          colors: "#0d1117 #30363d #ff4040 #ff4040 #c9d1d9"
+          category-order: contributions
+          locale: en
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit generated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images/
+          git diff --cached --quiet || git commit -m "Update profile statistics"
+          git push
