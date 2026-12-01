@@ -1,62 +1,88 @@
-LeadRider
+<div align="center">
 
-<h1 align="center">Hey, I'm LeadRider 👋</h1><p align="center">
-  <b>Python Backend Developer · JavaScript Developer · Open-Source Enthusiast</b>
-</p><p align="center">
-  Building backend systems, developer tools, APIs and practical projects.
-</p><p align="center">
-  <a href="https://leadrider.github.io">Website</a> ·
-  <a href="https://t.me/http2_js">Telegram</a> ·
-  <a href="https://github.com/LeadRider">GitHub</a>
-</p>---
+<img src="banner.png" alt="LeadRider banner" width="100%">
 
-About Me
+<br>
 
-I'm a developer interested in backend development, automation, networking and open-source software.
+**Backend Developer · JavaScript Developer · Open-Source Enthusiast**
 
-I enjoy building practical tools, experimenting with technologies and turning ideas into working projects.
+Building backend systems, APIs, automation tools and practical software projects.
 
-Tech Stack
+[Portfolio](https://leadrider.github.io) · [Telegram](https://t.me/http2_js) · [GitHub](https://github.com/LeadRider)
 
-Backend & Data
-
-"Python" (https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-"Redis" (https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-Frontend
-
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-"React" (https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-Telegram Development
-
-"Aiogram" (https://img.shields.io/badge/Aiogram-2CA5E0?style=flat-square&logo=telegram&logoColor=white)
+</div>
 
 ---
 
-Featured Projects
+## About Me
 
-Project| Description
-"ГдеБЕНЗ API" (https://github.com/LeadRider/gdebenz-client-api-docs)| API documentation and client integration
-"GeoSnap" (https://github.com/LeadRider/GeoSnap)| Geolocation-related project
-"VK Turn Proxy" (https://github.com/LeadRider/vk-turn-proxy)| VK TURN proxy project
+I'm a developer interested in backend development, frontend interfaces, networking, automation and open-source software.
 
----
+I enjoy exploring technologies, solving practical problems and turning ideas into working projects.
 
-GitHub Statistics
+## Tech Stack
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LeadRider&show_icons=true&theme=github_dark&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeadRider&layout=compact&theme=github_dark&hide_border=true" height="165" />
-</p>---
+### Languages
 
-Contact
-
-<p align="center">
-  <a href="https://leadrider.github.io">Portfolio</a> ·
-  <a href="https://t.me/http2_js">@http2_js</a>
-</p><p align="center">
-  <sub>Thanks for visiting my profile!</sub>
+<p>
+  <img src="https://img.shields.io/badge/Python-181818?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-181818?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-181818?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3">
 </p>
+
+### Backend & Data
+
+<p>
+  <img src="https://img.shields.io/badge/Redis-181818?style=for-the-badge&logo=redis&logoColor=DC382D" alt="Redis">
+  <img src="https://img.shields.io/badge/Aiogram-181818?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Aiogram">
+</p>
+
+### Frontend & UI
+
+<p>
+  <img src="https://img.shields.io/badge/React-181818?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+</p>
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/LeadRider/gdebenz-client-api-docs">ГдеБЕНЗ API</a></h3>
+      <p>Client API documentation and integration resources.</p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/LeadRider/GeoSnap">GeoSnap</a></h3>
+      <p>A geolocation-focused project.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3><a href="https://github.com/LeadRider/vk-turn-proxy">VK Turn Proxy</a></h3>
+      <p>Proxy project focused on VK TURN connectivity and protocol support.</p>
+    </td>
+  </tr>
+</table>
+
+## GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=LeadRider&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff4040&icon_color=ff4040&text_color=c9d1d9" alt="LeadRider GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeadRider&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff4040&text_color=c9d1d9" alt="Most used languages">
+
+</div>
+
+---
+
+<div align="center">
+
+### Get in touch
+
+[![Telegram](https://img.shields.io/badge/Telegram-@http2__js-181818?style=for-the-badge&logo=telegram&logoColor=26A5E4)](https://t.me/http2_js)
+[![Website](https://img.shields.io/badge/Website-leadrider.github.io-181818?style=for-the-badge&logo=googlechrome&logoColor=white)](https://leadrider.github.io)
+
+<sub>Made by LeadRider</sub>
+
+</div>
