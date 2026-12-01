@@ -69,9 +69,18 @@ I enjoy exploring technologies, solving practical problems and turning ideas int
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=LeadRider&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=ff4040&icon_color=ff4040&text_color=c9d1d9&rank_icon=github" alt="GitHub Statistics">
+<img width="49%" src="images/overview.svg" alt="GitHub Overview">
+<img width="49%" src="images/languages.svg" alt="Most Used Languages">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeadRider&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=ff4040&text_color=c9d1d9" alt="Most Used Languages">
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="images/contributions.svg" alt="Contribution Statistics">
 
 </div>
 
@@ -82,16 +91,6 @@ I enjoy exploring technologies, solving practical problems and turning ideas int
 <div align="center">
 
 <img width="70%" src="https://streak-stats.demolab.com?user=LeadRider&theme=dark&hide_border=true&background=0D1117&stroke=FF4040&ring=FF4040&fire=FF4040&currStreakLabel=FF4040" alt="GitHub Streak">
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LeadRider&bg_color=0d1117&color=ff4040&line=ff4040&point=ffffff&area=true&hide_border=true" alt="Contribution Activity">
 
 </div>
 
@@ -131,3 +130,4 @@ I enjoy exploring technologies, solving practical problems and turning ideas int
 <sub>Made by LeadRider</sub>
 
 </div>
+
