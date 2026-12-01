@@ -1,23 +1,62 @@
-# 👋 Hi, I'm [LeadRider]!
+LeadRider
 
-A Python backend developer and JavaScript frontend enthusiast. I build server logic and bring interfaces to life.
+<h1 align="center">Hey, I'm LeadRider 👋</h1><p align="center">
+  <b>Python Backend Developer · JavaScript Developer · Open-Source Enthusiast</b>
+</p><p align="center">
+  Building backend systems, developer tools, APIs and practical projects.
+</p><p align="center">
+  <a href="https://leadrider.github.io">Website</a> ·
+  <a href="https://t.me/http2_js">Telegram</a> ·
+  <a href="https://github.com/LeadRider">GitHub</a>
+</p>---
 
-## 🛠 My Tech Stack
+About Me
 
-### **Backend & Data**
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-### **Frontend & UI**
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+I'm a developer interested in backend development, automation, networking and open-source software.
 
-## 🤖 Telegram Bot Development
+I enjoy building practical tools, experimenting with technologies and turning ideas into working projects.
 
-I use modern asynchronous and synchronous frameworks to create effective Telegram bots, from simple utilities to complex systems with integration of external APIs and databases.
+Tech Stack
 
-**My bot development stack:**
+Backend & Data
 
-[![Aiogram](https://img.shields.io/badge/-Aiogram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://docs.aiogram.dev/)
-[![python-telegram-bot](https://img.shields.io/badge/python--telegram--bot-37aee2?style=for-the-badge&logo=telegram&logoColor=white)](https://github.com/python-telegram-bot/python-telegram-bot)
+"Python" (https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+"Redis" (https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+Frontend
+
+"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+"React" (https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+Telegram Development
+
+"Aiogram" (https://img.shields.io/badge/Aiogram-2CA5E0?style=flat-square&logo=telegram&logoColor=white)
+
+---
+
+Featured Projects
+
+Project| Description
+"ГдеБЕНЗ API" (https://github.com/LeadRider/gdebenz-client-api-docs)| API documentation and client integration
+"GeoSnap" (https://github.com/LeadRider/GeoSnap)| Geolocation-related project
+"VK Turn Proxy" (https://github.com/LeadRider/vk-turn-proxy)| VK TURN proxy project
+
+---
+
+GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=LeadRider&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeadRider&layout=compact&theme=github_dark&hide_border=true" height="165" />
+</p>---
+
+Contact
+
+<p align="center">
+  <a href="https://leadrider.github.io">Portfolio</a> ·
+  <a href="https://t.me/http2_js">@http2_js</a>
+</p><p align="center">
+  <sub>Thanks for visiting my profile!</sub>
+</p>
