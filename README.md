@@ -9,7 +9,7 @@
 
 Building backend systems, APIs, automation tools and practical software projects.
 
-[Portfolio](https://leadrider.github.io) · [Telegram](https://t.me/http2_js) · [GitHub](https://github.com/LeadRider)
+[Portfolio](https://leadrider.github.io) · [Telegram](https://t.me/LeadRider) · [GitHub](https://github.com/LeadRider)
 
 </div>
 
