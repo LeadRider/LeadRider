@@ -36,6 +36,10 @@ I enjoy exploring technologies, solving practical problems and turning ideas int
 
 I build backend systems, APIs and practical tools, and enjoy exploring how software works, from application-level code to Linux kernels.
 
+<div style="text-align: center; margin: 10px 0 20px 0;">
+  <hr style="border: 0; border-top: 1px solid rgba(139,124,255,0.3); width: 60%; margin: 0 auto;">
+</div>
+
 <div style="text-align: center; margin: 20px 0;">
   <span style="background: linear-gradient(135deg, #8B7CFF 0%, #55C7E8 100%); padding: 4px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: #0d1117;">
     🛠 Tech Stack
@@ -80,6 +84,10 @@ I build backend systems, APIs and practical tools, and enjoy exploring how softw
 
 ---
 
+<div style="text-align: center; margin: 10px 0 20px 0;">
+  <hr style="border: 0; border-top: 1px solid rgba(139,124,255,0.3); width: 60%; margin: 0 auto;">
+</div>
+
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -87,6 +95,10 @@ I build backend systems, APIs and practical tools, and enjoy exploring how softw
 <img src="images/overview.svg" alt="GitHub Overview" style="filter: hue-rotate(200deg) saturate(1.2); margin: 0 10px;"/>
 <img src="images/languages.svg" alt="Most Used Languages" style="filter: hue-rotate(200deg) saturate(1.2); margin: 0 10px;"/>
 
+</div>
+
+<div style="text-align: center; margin: 10px 0 20px 0;">
+  <hr style="border: 0; border-top: 1px solid rgba(139,124,255,0.3); width: 60%; margin: 0 auto;">
 </div>
 
 ---
@@ -125,6 +137,10 @@ Custom Linux 5.10.252 kernel for Tecno Pova 5 Pro (LH8n), with KernelSU-Next int
 
 ---
 
+<div style="text-align: center; margin: 10px 0 20px 0;">
+  <hr style="border: 0; border-top: 1px solid rgba(139,124,255,0.3); width: 60%; margin: 0 auto;">
+</div>
+
 ## 🔥 GitHub Streak
 
 <div align="center">
@@ -133,7 +149,9 @@ Custom Linux 5.10.252 kernel for Tecno Pova 5 Pro (LH8n), with KernelSU-Next int
 
 </div>
 
----
+<div style="text-align: center; margin: 10px 0 20px 0;">
+  <hr style="border: 0; border-top: 1px solid rgba(139,124,255,0.3); width: 60%; margin: 0 auto;">
+</div>
 
 ## 👁 Profile Views
 
@@ -143,7 +161,9 @@ Custom Linux 5.10.252 kernel for Tecno Pova 5 Pro (LH8n), with KernelSU-Next int
 
 </div>
 
----
+<div style="text-align: center; margin: 10px 0 20px 0;">
+  <hr style="border: 0; border-top: 1px solid rgba(139,124,255,0.3); width: 60%; margin: 0 auto;">
+</div>
 
 ## 📬 Get in Touch
 
@@ -154,7 +174,9 @@ Custom Linux 5.10.252 kernel for Tecno Pova 5 Pro (LH8n), with KernelSU-Next int
 
 </div>
 
----
+<div style="text-align: center; margin: 10px 0 20px 0;">
+  <hr style="border: 0; border-top: 1px solid rgba(139,124,255,0.3); width: 60%; margin: 0 auto;">
+</div>
 
 <div align="center">
 
