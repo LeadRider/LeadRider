@@ -1,6 +1,9 @@
 <div align="center" style="background: linear-gradient(135deg, #0d1117 0%, #1a1d2e 100%); padding: 20px; border-radius: 10; margin: 20px 0">
 
-<img src="https://raw.githubusercontent.com/LeadRider/LeadRider/main/banner.jpg" alt="LeadRider banner" width="100%" style="display: block; border-radius: 8; margin: 10px 0; height: auto; max-height: 300px; object-fit: cover; box-shadow: 0 10px 25px rgba(0,0,0,0.5);"/>
+<img src="https://raw.githubusercontent.com/LeadRider/LeadRider/main/banner.jpg" alt="LeadRider banner" width="100%" style="display: block; border-radius: 8; margin: 10px 0; height: auto; max-height: 300px; object-fit: cover; box-shadow: 0 10px 25px rgba(0,0,0,0.5); filter: hue-rotate(200deg) saturate(1.5);"/>
+
+<div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; border-radius: 8; background: linear-gradient(135deg, rgba(139,124,255,0.3) 0%, rgba(85,199,232,0.3) 100%); pointer-events: none;"/>
+</div>
 
 <br/>
 
