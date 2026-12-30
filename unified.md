@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.jpg" alt="LeadRider banner" width="100%"/>
+<img src="https://raw.githubusercontent.com/LeadRider/LeadRider/main/banner.jpg" alt="LeadRider banner" width="100%"/>
 
 <br/>
 
