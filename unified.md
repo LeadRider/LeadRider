@@ -84,6 +84,24 @@ I build backend systems, APIs and practical tools, and enjoy exploring how softw
 <img src="images/overview.svg" alt="GitHub Overview" style="filter: hue-rotate(200deg) saturate(1.2); margin: 0 10px;"/>
 <img src="images/languages.svg" alt="Most Used Languages" style="filter: hue-rotate(200deg) saturate(1.2); margin: 0 10px;"/>
 
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=LeadRider&row=1&column=7&theme=discord&no-frame=true&no-bg=true&margin-w=8" alt="GitHub Trophies"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeadRider/LeadRider/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeadRider/LeadRider/output/github-snake.svg" />
+  <img alt="GitHub Snake" src="https://raw.githubusercontent.com/LeadRider/LeadRider/output/github-snake.svg" />
+</picture>
+
 </div>
 
 ---
@@ -142,6 +160,10 @@ Custom Linux 5.10.252 kernel for Tecno Pova 5 Pro (LH8n), with KernelSU-Next int
 
 [![Telegram](https://img.shields.io/badge/Telegram-@LeadRider-8B7CFF?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/LeadRider?direct)
 [![Website](https://img.shields.io/badge/Website-leadrider.github.io-55C7E8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://leadrider.github.io)
+
+<br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote"/>
 
 </div>
 
