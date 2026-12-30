@@ -43,7 +43,7 @@ I build backend systems, APIs and practical tools, and enjoy exploring how softw
 **Backend & Data**
 
 [![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
-[![Aiogram](https://img.shields.io/badge/Aiogram-2CA5E0?style=for-the-badge&logo=telemetry&logoColor=white)](https://docs.aiogram.dev/)
+[![Aiogram](https://img.shields.io/badge/Aiogram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://docs.aiogram.dev/)
 
 <br/>
 
@@ -82,8 +82,6 @@ I build backend systems, APIs and practical tools, and enjoy exploring how softw
 </a>
 
 </div>
-
----
 
 ### 🔹 SuiKernel
 
