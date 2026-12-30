@@ -77,9 +77,6 @@ I build backend systems, APIs and practical tools, and enjoy exploring how softw
 <a href="https://github.com/LeadRider/GeoSnap">
   <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LeadRider&repo=GeoSnap&theme=transparent&hide_border=true&bg_color=0D1117&title_color=55C7E8&icon_color=8B7CFF&text_color=c9d1d9" alt="GeoSnap"/>
 </a>
-<a href="https://github.com/LeadRider/vk-turn-proxy">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LeadRider&repo=vk-turn-proxy&theme=transparent&hide_border=true&bg_color=0D1117&title_color=55C7E8&icon_color=8B7CFF&text_color=c9d1d9" alt="VK Turn Proxy"/>
-</a>
 
 </div>
 
