@@ -1,8 +1,11 @@
-<div align="center" style="background: linear-gradient(135deg, #0d1117 0%, #1a1d2e 100%); padding: 20px; border-radius: 10; margin: 20px 0">
+<div align="center" style="background: linear-gradient(135deg, #0d1117 0%, #1a1d2e 100%); padding: 30px; border-radius: 15; margin: 25px 0; position: relative; overflow: hidden; border: 1px solid rgba(139,124,255,0.3); box-shadow: 0 0 0 1px rgba(139,124,255,0.1), 0 25px 50px rgba(0,0,0,0.5);">
 
-<img src="https://raw.githubusercontent.com/LeadRider/LeadRider/main/banner.jpg" alt="LeadRider banner" width="100%" style="display: block; border-radius: 8; margin: 10px 0; height: auto; max-height: 300px; object-fit: cover; box-shadow: 0 10px 25px rgba(0,0,0,0.5); filter: hue-rotate(200deg) saturate(1.5);"/>
+  <!-- Decorative bottom shape -->
+  <div style="position: absolute; bottom: 0; left: 0; right: 0; height: 50px; background: linear-gradient(180deg, rgba(139,124,255,0.4) 0%, transparent 100%);"></div>
 
-<div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; border-radius: 8; background: linear-gradient(135deg, rgba(139,124,255,0.3) 0%, rgba(85,199,232,0.3) 100%); pointer-events: none;"/>
+  <img src="https://raw.githubusercontent.com/LeadRider/LeadRider/main/banner.jpg" alt="LeadRider banner" width="100%" style="display: block; border-radius: 12; margin: 0 auto; height: auto; max-height: 400px; object-fit: cover; box-shadow: 0 30px 60px rgba(0,0,0,0.7); filter: hue-rotate(200deg) saturate(1.3); transition: transform 0.3s ease;"/>
+
+  <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; border-radius: 12; background: linear-gradient(135deg, rgba(139,124,255,0.2) 0%, rgba(85,199,232,0.2) 100%); pointer-events: none;"/>
 </div>
 
 <br/>
