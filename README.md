@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B7CFF,100:55C7E8&height=200&section=header&text=LeadRider&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20JavaScript%20Developer%20%C2%B7%20Open-Source%20Enthusiast&descAlignY=58&descSize=16"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B7CFF,100:55C7E8&height=200&section=header&text=LeadRider&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20JavaScript%20Developer%20%C2%B7%20Open-Source%20Enthusiast&descAlignY=58&descSize=16&animation=twinkling"/>
 
 <div align="center">
 
@@ -18,7 +18,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B7CFF,100:55C7E8&height=3"/>
 
 ## 👤 About Me
 
@@ -28,7 +28,7 @@ I enjoy exploring technologies, solving practical problems and turning ideas int
 
 I build backend systems, APIs and practical tools, and enjoy exploring how software works, from application-level code to Linux kernels.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B7CFF,100:55C7E8&height=3"/>
 
 ## 🛠 Tech Stack
 
@@ -64,9 +64,13 @@ I build backend systems, APIs and practical tools, and enjoy exploring how softw
 [![Kali NetHunter](https://img.shields.io/badge/Kali%20NetHunter-557C94?style=flat-square&logo=kalilinux&logoColor=white)](https://www.kali.org/get-kali/#kali-mobile)
 [![KernelSU Next](https://img.shields.io/badge/KernelSU%20Next-8B7CFF?style=flat-square&logo=android&logoColor=white)](https://github.com/KernelSU-Next/KernelSU-Next)
 
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=python,js,cs,html,css,redis,react,android,linux,git,github&theme=dark&perline=6" alt="Skills"/>
+
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B7CFF,100:55C7E8&height=3"/>
 
 ## 📊 GitHub Statistics
 
@@ -81,6 +85,10 @@ I build backend systems, APIs and practical tools, and enjoy exploring how softw
 
 <br/><br/>
 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LeadRider&theme=github_dark" alt="Profile Details"/>
+
+<br/><br/>
+
 <img src="images/overview.svg" alt="GitHub Overview" style="filter: hue-rotate(200deg) saturate(1.2); margin: 0 10px;"/>
 <img src="images/languages.svg" alt="Most Used Languages" style="filter: hue-rotate(200deg) saturate(1.2); margin: 0 10px;"/>
 
@@ -90,7 +98,17 @@ I build backend systems, APIs and practical tools, and enjoy exploring how softw
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B7CFF,100:55C7E8&height=3"/>
+
+## 🌌 3D Contribution Graph
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/LeadRider/LeadRider/main/profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Graph" width="100%"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B7CFF,100:55C7E8&height=3"/>
 
 ## 🐍 Contribution Snake
 
@@ -104,7 +122,7 @@ I build backend systems, APIs and practical tools, and enjoy exploring how softw
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B7CFF,100:55C7E8&height=3"/>
 
 ## 📦 Featured Projects
 
@@ -128,7 +146,7 @@ Custom Linux 5.10.252 kernel for Tecno Pova 5 Pro (LH8n), with KernelSU-Next int
 
 [View SuiKernel repository →](https://github.com/LeadRider/android_kernel_tecno_lh8n_5.10_nethunter)
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B7CFF,100:55C7E8&height=3"/>
 
 ## 📈 Contribution Activity
 
@@ -142,7 +160,7 @@ Custom Linux 5.10.252 kernel for Tecno Pova 5 Pro (LH8n), with KernelSU-Next int
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B7CFF,100:55C7E8&height=3"/>
 
 ## 👁 Profile Views
 
@@ -152,7 +170,7 @@ Custom Linux 5.10.252 kernel for Tecno Pova 5 Pro (LH8n), with KernelSU-Next int
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B7CFF,100:55C7E8&height=3"/>
 
 ## 📬 Get in Touch
 
@@ -166,7 +184,5 @@ Custom Linux 5.10.252 kernel for Tecno Pova 5 Pro (LH8n), with KernelSU-Next int
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote"/>
 
 </div>
-
----
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B7CFF,100:55C7E8&height=120&section=footer&text=Made%20with%20%E2%9D%A4%EF%B8%8F%20by%20LeadRider&fontSize=20&fontColor=ffffff&fontAlignY=75&animation=twinkling"/>
