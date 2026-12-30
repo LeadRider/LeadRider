@@ -1,6 +1,6 @@
-<div align="center">
+<div align="center" style="background: linear-gradient(135deg, #0d1117 0%, #1a1d2e 100%); padding: 20px; border-radius: 10; margin: 20px 0">
 
-<img src="https://raw.githubusercontent.com/LeadRider/LeadRider/main/banner.jpg" alt="LeadRider banner" width="100%"/>
+<img src="https://raw.githubusercontent.com/LeadRider/LeadRider/main/banner.jpg" alt="LeadRider banner" width="100%" style="display: block; border-radius: 8; margin: 10px 0; height: auto; max-height: 300px; object-fit: cover; box-shadow: 0 10px 25px rgba(0,0,0,0.5);"/>
 
 <br/>
 
