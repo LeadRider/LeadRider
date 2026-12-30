@@ -22,6 +22,8 @@
 
 I'm a developer interested in backend development, frontend interfaces, networking, automation, Android and open-source software.
 
+I enjoy exploring technologies, solving practical problems and turning ideas into working projects.
+
 I build backend systems, APIs and practical tools, and enjoy exploring how software works, from application-level code to Linux kernels.
 
 ---
@@ -59,6 +61,17 @@ I build backend systems, APIs and practical tools, and enjoy exploring how softw
 [![Linux Kernel](https://img.shields.io/badge/Linux%20Kernel-FCC624?style=flat-square&logo=linux&logoColor=black)](https://kernel.org/)
 [![Kali NetHunter](https://img.shields.io/badge/Kali%20NetHunter-557C94?style=flat-square&logo=kalilinux&logoColor=white)](https://www.kali.org/get-kali/#kali-mobile)
 [![KernelSU Next](https://img.shields.io/badge/KernelSU%20Next-8B7CFF?style=flat-square&logo=android&logoColor=white)](https://github.com/KernelSU-Next/KernelSU-Next)
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="images/overview.svg" alt="GitHub Overview">
+<img src="images/languages.svg" alt="Most Used Languages">
 
 </div>
 
