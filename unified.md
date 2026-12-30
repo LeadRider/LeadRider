@@ -73,8 +73,8 @@ I build backend systems, APIs and practical tools, and enjoy exploring how softw
 
 <div align="center">
 
-<img src="images/overview.svg" alt="GitHub Overview">
-<img src="images/languages.svg" alt="Most Used Languages">
+<img src="images/overview.svg" alt="GitHub Overview" style="filter: hue-rotate(200deg) saturate(1.2); margin: 0 10px;"/>
+<img src="images/languages.svg" alt="Most Used Languages" style="filter: hue-rotate(200deg) saturate(1.2); margin: 0 10px;"/>
 
 </div>
 
