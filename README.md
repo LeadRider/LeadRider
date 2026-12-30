@@ -63,10 +63,6 @@ Building backend systems, APIs, automation tools and practical software projects
 | [**GeoSnap**](https://github.com/LeadRider/GeoSnap) | GeoSnap project |
 | [**Android Kernel (Tecno LH8N, 5.10)**](https://github.com/LeadRider/android_kernel_tecno_lh8n_5.10_nethunter) | Android 5.10 kernel for Tecno LH8N with Kali NetHunter support |
 
-<br/>
-
-[![Kernel Card](https://github-readme-stats.vercel.app/api/pin/?username=LeadRider&repo=android_kernel_tecno_lh8n_5.10_nethunter&theme=dark&bg_color=0D1117&title_color=FF4040&icon_color=FF4040&text_color=c9d1d9&hide_border=true)](https://github.com/LeadRider/android_kernel_tecno_lh8n_5.10_nethunter)
-
 </div>
 
 ---
