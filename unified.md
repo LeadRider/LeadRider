@@ -24,7 +24,11 @@
 
 ---
 
-## 👤 About Me
+<div style="text-align: center; margin: 20px 0;">
+  <span style="background: linear-gradient(135deg, #8B7CFF 0%, #55C7E8 100%); padding: 4px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: #0d1117;">
+    👤 About Me
+  </span>
+</div>
 
 I'm a developer interested in backend development, frontend interfaces, networking, automation, Android and open-source software.
 
@@ -32,7 +36,11 @@ I enjoy exploring technologies, solving practical problems and turning ideas int
 
 I build backend systems, APIs and practical tools, and enjoy exploring how software works, from application-level code to Linux kernels.
 
----
+<div style="text-align: center; margin: 20px 0;">
+  <span style="background: linear-gradient(135deg, #8B7CFF 0%, #55C7E8 100%); padding: 4px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: #0d1117;">
+    🛠 Tech Stack
+  </span>
+</div>
 
 ## 🛠 Tech Stack
 
