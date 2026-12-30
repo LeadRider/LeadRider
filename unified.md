@@ -77,7 +77,7 @@ I build backend systems, APIs and practical tools, and enjoy exploring how softw
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=LeadRider&theme=dark&hide_border=true&background=0D1117&ring=8B7CFF&fire=55C7E8&currStreakLabel=55C7E8&border=30363D" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com/?user=LeadRider&theme=dark&hide_border=true&background=0D1117&ring=8B7CFF&fire=55C7E8&currStreakLabel=55C7E8&border=30363D" alt="GitHub Streak"/>
 
 <br/><br/>
 
