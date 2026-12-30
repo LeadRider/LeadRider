@@ -1,106 +1,145 @@
-
 <div align="center">
 
-<img src="banner.png" alt="LeadRider banner" width="100%">
+<img src="banner.png" alt="LeadRider banner" width="100%"/>
 
-<br>
+# Hi, I'm LeadRider
 
-**Backend Developer · JavaScript Developer · Open-Source Enthusiast**
+### Backend Developer · JavaScript Developer · Open-Source Enthusiast
+
+[![GitHub](https://img.shields.io/badge/GitHub-LeadRider-FF4040?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LeadRider)
+[![Portfolio](https://img.shields.io/badge/Portfolio-leadrider.github.io-FF4040?style=for-the-badge&logo=googlechrome&logoColor=white)](https://leadrider.github.io)
+[![Telegram](https://img.shields.io/badge/Telegram-@LeadRider-FF4040?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/LeadRider?direct)
+
+</div>
+
+---
+
+## 👤 About Me
 
 Building backend systems, APIs, automation tools and practical software projects.
 
-[Portfolio](https://leadrider.github.io) · [Telegram](https://t.me/LeadRider) · [GitHub](https://github.com/LeadRider)
-
-</div>
-
 ---
 
-## About Me
+## 🛠 Tech Stack
 
-I'm a developer interested in backend development, frontend interfaces, networking, automation and open-source software.
-
-I enjoy exploring technologies, solving practical problems and turning ideas into working projects.
-
-## Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Python-181818?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-181818?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-181818?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3">
-</p>
-
-### Backend & Data
-
-<p>
-  <img src="https://img.shields.io/badge/Redis-181818?style=for-the-badge&logo=redis&logoColor=DC382D" alt="Redis">
-  <img src="https://img.shields.io/badge/Aiogram-181818?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Aiogram">
-</p>
-
-### Frontend & UI
-
-<p>
-  <img src="https://img.shields.io/badge/React-181818?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-</p>
-
----
-
-## Featured Projects
+**Languages**
 
 <div align="center">
 
-<a href="https://github.com/LeadRider/gdebenz-client-api-docs">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LeadRider&repo=gdebenz-client-api-docs&hide_border=true&bg_color=0d1117&title_color=ff4040&icon_color=ff4040&text_color=c9d1d9" alt="ГдеБЕНЗ API">
-</a>
-<a href="https://github.com/LeadRider/GeoSnap">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LeadRider&repo=GeoSnap&hide_border=true&bg_color=0d1117&title_color=ff4040&icon_color=ff4040&text_color=c9d1d9" alt="GeoSnap">
-</a>
-<a href="https://github.com/LeadRider/vk-turn-proxy">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LeadRider&repo=vk-turn-proxy&hide_border=true&bg_color=0d1117&title_color=ff4040&icon_color=ff4040&text_color=c9d1d9" alt="VK Turn Proxy">
-</a>
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/LeadRider)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/LeadRider)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/LeadRider)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://github.com/LeadRider)
+[![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://github.com/LeadRider)
+
+</div>
+
+**Backend & Data**
+
+<div align="center">
+
+[![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://github.com/LeadRider)
+[![Aiogram](https://img.shields.io/badge/Aiogram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://github.com/LeadRider)
+
+</div>
+
+**Frontend & UI**
+
+<div align="center">
+
+[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://github.com/LeadRider)
 
 </div>
 
 ---
 
-## GitHub Statistics
+## 📦 Featured Projects
 
 <div align="center">
 
-<img width="49%" src="images/overview.svg" alt="GitHub Overview">
-<img width="49%" src="images/languages.svg" alt="Most Used Languages">
+| Project | Description |
+|:--|:--|
+| [**ГдеБЕНЗ API**](https://github.com/LeadRider/gdebenz-client-api-docs) | Документация клиентского API сервиса ГдеБЕНЗ |
+| [**GeoSnap**](https://github.com/LeadRider/GeoSnap) | Проект GeoSnap |
+| [**Android Kernel (Tecno LH8N, 5.10)**](https://github.com/LeadRider/android_kernel_tecno_lh8n_5.10_nethunter) | Ядро Android 5.10 для Tecno LH8N с поддержкой Kali NetHunter |
+
+<br/>
+
+[![Kernel Card](https://github-readme-stats.vercel.app/api/pin/?username=LeadRider&repo=android_kernel_tecno_lh8n_5.10_nethunter&theme=dark&bg_color=0D1117&title_color=FF4040&icon_color=FF4040&text_color=c9d1d9&hide_border=true)](https://github.com/LeadRider/android_kernel_tecno_lh8n_5.10_nethunter)
 
 </div>
 
 ---
 
-## Contribution Activity
+## 🧩 Android & Kernel Development
 
 <div align="center">
 
-<img width="100%" src="images/contributions.svg" alt="Contribution Statistics">
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/LeadRider)
+[![Linux Kernel](https://img.shields.io/badge/Linux%20Kernel-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/LeadRider)
+[![Kali NetHunter](https://img.shields.io/badge/Kali%20NetHunter-557C94?style=flat-square&logo=kalilinux&logoColor=white)](https://github.com/LeadRider)
 
 </div>
 
 ---
 
-## GitHub Streak
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="70%" src="https://streak-stats.demolab.com?user=LeadRider&theme=dark&hide_border=true&background=0D1117&stroke=FF4040&ring=FF4040&fire=FF4040&currStreakLabel=FF4040" alt="GitHub Streak">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=LeadRider&show_icons=true&theme=dark&bg_color=0D1117&title_color=FF4040&icon_color=FF4040&text_color=c9d1d9&hide_border=true" alt="GitHub Stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeadRider&layout=compact&langs_count=8&theme=dark&bg_color=0D1117&title_color=FF4040&text_color=c9d1d9&hide_border=true" alt="Top Languages"/>
 
 </div>
 
 ---
 
-## GitHub Trophies
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=LeadRider&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=LeadRider&theme=github-compact&bg_color=0D1117&color=FF4040&line=FF4040&point=ffffff&area=true&hide_border=true" alt="Contribution Graph"/>
+
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=LeadRider&theme=dark&background=0D1117&ring=FF4040&fire=FF4040&currStreakLabel=FF4040&border=FF4040" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=LeadRider&theme=darkhub&column=7&margin-w=12&margin-h=12" alt="GitHub Trophies"/>
+
+</div>
+
+---
+
+## 👁 Profile Views
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=LeadRider&color=FF4040&style=flat-square&label=Profile+Views" alt="Profile Views"/>
+
+</div>
+
+---
+
+## 📬 Get in Touch
+
+<div align="center">
+
+[![Telegram](https://img.shields.io/badge/Telegram-@LeadRider-FF4040?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/LeadRider?direct)
+[![Website](https://img.shields.io/badge/Website-leadrider.github.io-FF4040?style=for-the-badge&logo=googlechrome&logoColor=white)](https://leadrider.github.io)
 
 </div>
 
@@ -108,26 +147,6 @@ I enjoy exploring technologies, solving practical problems and turning ideas int
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=LeadRider&label=PROFILE+VIEWS&color=ff4040&style=flat-square" alt="Profile Views">
+<sub>Made with ❤️ and red accents by LeadRider</sub>
 
 </div>
-
----
-
-## Get in Touch
-
-<div align="center">
-
-<a href="https://t.me/http2_js">
-  <img src="https://img.shields.io/badge/Telegram-@http2__js-181818?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram">
-</a>
-<a href="https://leadrider.github.io">
-  <img src="https://img.shields.io/badge/Website-leadrider.github.io-181818?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website">
-</a>
-
-<br><br>
-
-<sub>Made by LeadRider</sub>
-
-</div>
-
