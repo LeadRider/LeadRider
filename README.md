@@ -76,8 +76,9 @@ I build backend systems, APIs and practical tools, and enjoy exploring how softw
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=LeadRider&show_icons=true&hide_border=true&bg_color=0D1117&title_color=55C7E8&icon_color=8B7CFF&text_color=c9d1d9&include_all_commits=true&count_private=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeadRider&layout=compact&hide_border=true&bg_color=0D1117&title_color=55C7E8&text_color=c9d1d9&langs_count=8"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=LeadRider&show_icons=true&hide_border=true&bg_color=0D1117&title_color=55C7E8&icon_color=8B7CFF&text_color=c9d1d9&include_all_commits=true&count_private=true"/>
+
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LeadRider&layout=compact&hide_border=true&bg_color=0D1117&title_color=55C7E8&text_color=c9d1d9&langs_count=8"/>
 
 <br/><br/>
 
